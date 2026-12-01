@@ -70,7 +70,7 @@ jobs:
             -DSHERPA_ONNX_ENABLE_BINARY=OFF \
             -DCMAKE_INSTALL_PREFIX=./install \
             ..
-          cmake --build . --target install --config Release
+          cmake --build . --target install --config Release -j 4
 
       - name: Set library paths
         shell: bash
@@ -397,7 +397,7 @@ jobs:
             -DSHERPA_ONNX_ENABLE_BINARY=OFF \
             -DCMAKE_INSTALL_PREFIX=./install \
             ..
-          cmake --build . --target install --config Release
+          cmake --build . --target install --config Release -j 4
 
       - name: Set library paths
         shell: bash

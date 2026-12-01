@@ -102,7 +102,7 @@ jobs:
           export PATH="/usr/lib/ccache:/usr/local/opt/ccache/libexec:$PATH"
 
           cd build
-          cmake --build . --target install --config Release
+          cmake --build . --target install --config Release -j 4
 
           ls -lh install/lib/
 

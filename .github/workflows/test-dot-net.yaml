@@ -65,7 +65,7 @@ jobs:
             -DSHERPA_ONNX_ENABLE_BINARY=OFF \
             ..
 
-          cmake --build . --target install --config Release
+          cmake --build . --target install --config Release -j 4
 
           rm -rf install/share
           rm -rf install/lib/pkg*

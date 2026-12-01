@@ -71,7 +71,7 @@ jobs:
             -DSHERPA_ONNX_ENABLE_BINARY=ON \
             ..
 
-          cmake --build . --target install --config Release
+          cmake --build . --target install --config Release -j 4
           rm -rf install/pkgconfig
 
       - name: Create tar file
